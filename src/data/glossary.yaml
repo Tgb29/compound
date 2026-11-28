@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: generic-drug
+  term: Generic drug
+  definition: A copy of a pill or other simple chemical drug, sold once the original's patents run out or under a license. It has the same active ingredient and must work the same way in the body, so it doesn't repeat the big trials, and it usually costs far less than the brand.
+  learn: how-a-medicine-gets-made
