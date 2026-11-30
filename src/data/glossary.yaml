@@ -108,6 +108,11 @@
   definition: The number of years you live in good health, as opposed to lifespan, the total years you live.
   learn: longevity-without-the-hype
 
+- id: intent-to-treat
+  term: Intent-to-treat analysis
+  definition: Counting every patient who was randomly assigned in a trial, whether or not they took the drug as told or finished the study. It is the stricter, more realistic test of a drug. A per-protocol analysis counts only patients who followed the rules and usually looks better.
+  learn: how-to-read-a-paper
+
 - id: ind
   term: IND
   definition: Investigational New Drug application — what a company files with the FDA before it can test a drug in people for the first time.
