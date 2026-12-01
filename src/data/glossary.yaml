@@ -123,6 +123,11 @@
   definition: Metabolic dysfunction-associated steatohepatitis — fatty liver disease with inflammation that can lead to scarring and liver failure. Formerly called NASH; GLP-1 drugs are now used for it.
   learn: glp1s-and-whats-next
 
+- id: meta-analysis
+  term: Meta-analysis
+  definition: A study that pools the results of many earlier studies to get a bigger, steadier answer. It is only as good as the studies it combines, so pooling many observational studies still shows links, not proof of cause.
+  learn: how-to-read-a-paper
+
 - id: mtor
   term: mTOR
   definition: A protein that acts as a cell's nutrient sensor and growth switch. Dialing it down with the drug rapamycin extends lifespan in mice.
