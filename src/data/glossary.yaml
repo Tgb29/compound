@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: non-inferiority
+  term: Non-inferiority trial
+  definition: A trial built to show a new treatment is not meaningfully worse than an existing one, rather than better than a placebo. If it clears that bar, researchers can then test whether it is actually better.
+  learn: how-to-read-a-paper
