@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: biosimilar
+  term: Biosimilar
+  definition: A close copy of a biologic drug that regulators have found works the same, with no meaningful differences. It can't be an exact copy like a generic pill. An "interchangeable" biosimilar has extra proof that switching is safe, so pharmacists can usually substitute it without asking the doctor.
+  learn: how-a-medicine-gets-made
