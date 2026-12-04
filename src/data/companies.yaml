@@ -68,9 +68,9 @@
   kind: public
   focus: ai-discovery
   what: Uses generative AI to choose disease targets and design molecules. Listed in Hong Kong since Dec 2025.
-  latest: "Sep 2026: first patient dosed in its Phase 3 trial of rentosertib for lung scarring."
+  latest: "Dec 2026: named ISM3167, an aging-linked APJ pill tested in mice, as a drug candidate and signed an AI enzyme-design deal with Hansa Biopharma."
   url: https://insilico.com
-  source: https://insilico.com/news/isn1009261-insilico-medicine-doses-first-patient-genesis-ipf-3
+  source: https://www.prnewswire.com/news-releases/ai-against-aging-target-insilico-medicine-nominates-oral-biased-apj-agonist-ism3167-as-preclinical-candidate-302957682.html
 
 - id: generate
   name: Generate Biomedicines
