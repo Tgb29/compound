@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: autoimmune-disease
+  term: Autoimmune disease
+  definition: An illness where the immune system mistakes the body's own tissue for an invader and attacks it, as in lupus, rheumatoid arthritis or type 1 diabetes. Many treatments calm or reset part of the immune system.
+  learn: how-a-medicine-gets-made
