@@ -108,6 +108,11 @@
   definition: The number of years you live in good health, as opposed to lifespan, the total years you live.
   learn: longevity-without-the-hype
 
+- id: head-to-head-trial
+  term: Head-to-head trial
+  definition: A trial that compares two active drugs directly, instead of comparing one drug with a placebo. It is the clearest way to show one medicine beats another, and companies run few of them because a loss is public and costly.
+  learn: how-a-medicine-gets-made
+
 - id: ind
   term: IND
   definition: Investigational New Drug application — what a company files with the FDA before it can test a drug in people for the first time.
