@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: enzyme-replacement-therapy
+  term: Enzyme replacement therapy
+  definition: A treatment that supplies an enzyme (a protein that does a chemical job in the body) that a patient's genes can't make properly. It's given by regular infusion; for brain diseases the hard part is getting the enzyme past the barrier that shields the brain from the blood.
+  learn: how-a-medicine-gets-made
