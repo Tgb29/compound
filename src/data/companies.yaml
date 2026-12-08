@@ -8,9 +8,9 @@
   kind: public
   focus: big-pharma
   what: Maker of Zepbound/Mounjaro (tirzepatide) and the Foundayo pill. Leads the obesity-drug market, with retatrutide next.
-  latest: "Oct 2026: the EU medicines committee backed Foundayo for obesity and diabetes. Q3 results due Oct 29."
+  latest: "Dec 2026: at an investor event, the CEO called about $91B in 2026 sales a new floor; Phase 3 trials of Foundayo in menopause and PMOS start in 2027."
   url: https://www.lilly.com
-  source: https://www.pharmexec.com/view/ema-panel-backs-lilly-foundayo-obesity-type-2-diabetes-europe
+  source: https://www.biospace.com/business/lillys-91b-revenue-is-new-baseline-not-a-peak-ceo-ricks-promises
 
 - id: novo-nordisk
   name: Novo Nordisk
@@ -68,9 +68,9 @@
   kind: public
   focus: ai-discovery
   what: Uses generative AI to choose disease targets and design molecules. Listed in Hong Kong since Dec 2025.
-  latest: "Sep 2026: first patient dosed in its Phase 3 trial of rentosertib for lung scarring."
+  latest: "Dec 2026: published Precious3GPT, a free AI model of aging biology; 5 of 22 molecules it suggested were active against aging cells in the lab."
   url: https://insilico.com
-  source: https://insilico.com/news/isn1009261-insilico-medicine-doses-first-patient-genesis-ipf-3
+  source: https://www.eurekalert.org/news-releases/1154975
 
 - id: generate
   name: Generate Biomedicines
