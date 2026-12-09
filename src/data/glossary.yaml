@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: cvr
+  term: Contingent value right (CVR)
+  definition: An IOU handed to a company's shareholders when it is bought. It pays extra money later only if something specific happens, such as a drug winning approval or hitting a sales goal. It helps buyer and seller agree on a price when they disagree about a drug's odds.
+  learn: read-biotech-like-an-investor
