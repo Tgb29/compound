@@ -211,3 +211,7 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: nlrp3-inflammasome
+  term: NLRP3 inflammasome
+  definition: An alarm system inside immune cells. When it senses damage or infection it switches on inflammation. Too much of it is linked to heart disease, some blood cancers and brain diseases, so drugmakers are racing to make pills that calm it down.
