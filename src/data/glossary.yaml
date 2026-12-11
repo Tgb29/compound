@@ -211,3 +211,7 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: sirna
+  term: siRNA
+  definition: Short for small interfering RNA. A tiny strand of genetic material that finds the instruction message (messenger RNA) for one specific protein and destroys it, so the body makes less of that protein. Some siRNA drugs keep working for months after a single shot.
