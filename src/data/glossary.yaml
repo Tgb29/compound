@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: chmp-opinion
+  term: CHMP opinion
+  definition: The recommendation from the European Medicines Agency's drug committee (the CHMP) on whether a medicine should be approved in the EU. The European Commission makes the final decision, usually about two months later, and each country then decides price and coverage.
+  learn: how-a-medicine-gets-made
