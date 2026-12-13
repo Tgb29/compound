@@ -211,3 +211,7 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: relapsed-refractory
+  term: Relapsed or refractory
+  definition: Relapsed means a cancer came back after treatment worked for a while; refractory means it didn't respond to treatment at all. New cancer drugs are usually tested in these patients first, then move to earlier treatment if they work.
