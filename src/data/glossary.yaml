@@ -211,3 +211,7 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: car-t
+  term: CAR-T cell therapy
+  definition: A treatment made from a patient's own immune T cells, which are taken out, given a new receptor (the CAR) that locks onto a chosen target, and infused back. It can wipe out cancer or rogue immune cells, but can also trigger dangerous inflammation or nerve side effects.
