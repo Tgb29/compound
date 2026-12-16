@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: positive-predictive-value
+  term: Positive predictive value
+  definition: Of everyone a test calls positive, the share who truly have the disease. The rest are false alarms who go on to extra tests they didn't need.
+  learn: how-to-read-a-paper
