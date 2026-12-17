@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: interim-analysis
+  term: Interim analysis
+  definition: A look at a trial's results before it's finished, often in only part of the patients. It can give an early hint, but small groups and short follow-up make the numbers shaky, so the final results can look quite different.
+  learn: how-to-read-a-paper
