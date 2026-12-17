@@ -88,9 +88,9 @@
   kind: public
   focus: ai-discovery
   what: Designs antibodies with generative AI. Lead drug ABS-201 targets hair loss and endometriosis.
-  latest: "Aug 2026: raised $100M, including $40M from Eli Lilly."
+  latest: "Dec 2026: shares fell by about a third after small interim hair-loss results for ABS-201."
   url: https://www.absci.com
-  source: https://www.sec.gov/Archives/edgar/data/0001672688/000167268826000134/exhibit991-2026q210xqpr.htm
+  source: https://www.dermatologytimes.com/view/abs-201-shows-promising-hair-regrowth-in-phase-1-2a-pattern-hair-loss-trial
 
 - id: isomorphic
   name: Isomorphic Labs
