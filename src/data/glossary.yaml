@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: fixed-dose-combination
+  term: Fixed-dose combination
+  definition: Two or more drugs packed into one pill or shot at set doses, so patients take one product instead of several. Novo's Glemway combines a GLP-1 drug and an amylin drug in a single weekly pen.
+  learn: glp1s-and-whats-next
