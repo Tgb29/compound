@@ -17,10 +17,10 @@
   ticker: NVO
   kind: public
   focus: big-pharma
-  what: Maker of Ozempic and Wegovy (semaglutide) and the first GLP-1 weight-loss pill. CagriSema and amycretin are next.
-  latest: "Oct 2026: new CagriSema data showed about 25% average weight loss in women; an FDA decision is expected in Q4."
+  what: Maker of Ozempic and Wegovy (semaglutide), the first GLP-1 weight-loss pill and Glemway (CagriSema). Amycretin is next.
+  latest: "Dec 2026: the FDA approved Glemway, its weekly semaglutide-plus-amylin shot, with launch starting in late December."
   url: https://www.novonordisk.com
-  source: https://www.prnewswire.com/news-releases/novos-cagrisema-was-associated-with-25-weight-loss-on-average-for-women-in-a-post-hoc-analysis-of-redefine-1-presented-at-the-menopause-society-annual-meeting-302914051.html
+  source: https://www.hcplive.com/view/fda-approves-glemway-first-glp-1-ra-amylin-analog-combination-obesity
 
 - id: amgen
   name: Amgen

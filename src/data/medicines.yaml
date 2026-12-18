@@ -38,16 +38,16 @@
   source: https://www.biospace.com/press-releases/novo-nordisk-receives-european-commission-approval-of-wegovy-pill-as-first-oral-glp-1-for-weight-management-in-the-eu-single-ready-to-use-pen-for-higher-dose-7-2-mg-also-approved
 
 - id: cagrisema
-  name: CagriSema
+  name: Glemway (CagriSema)
   company: Novo Nordisk
   ticker: NVO
   area: obesity
   what: Weekly injection combining semaglutide (GLP-1) with cagrilintide, a long-acting copy of the fullness hormone amylin.
-  stage: Filed (US)
-  latest: "Oct 2026: a post hoc look at the REDEFINE 1 trial found women lost about 25% of body weight on average at 68 weeks."
-  next: Novo expects the FDA decision in Q4 2026. It filed in Dec 2025; no PDUFA date is public.
-  asof: 2026-10-20
-  source: https://www.prnewswire.com/news-releases/novos-cagrisema-was-associated-with-25-weight-loss-on-average-for-women-in-a-post-hoc-analysis-of-redefine-1-presented-at-the-menopause-society-annual-meeting-302914051.html
+  stage: Approved (US)
+  latest: "Dec 17, 2026: the FDA approved it as Glemway for adults with obesity, or overweight plus a weight-related condition. In its main trial people lost 20.4% of their weight at 68 weeks versus 2.8% on placebo."
+  next: Telehealth launch in late Dec 2026, then pharmacies in early Jan 2027.
+  asof: 2026-12-17
+  source: https://www.hcplive.com/view/fda-approves-glemway-first-glp-1-ra-amylin-analog-combination-obesity
 
 - id: amycretin
   name: Amycretin (zenagamtide)
