@@ -211,3 +211,7 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: proposed-rule
+  term: Proposed rule
+  definition: A draft regulation a US agency like the FDA publishes so the public can comment before it takes effect. The agency reviews the comments, may revise the text, and then issues a final rule, often a year or more later.
