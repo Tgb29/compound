@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: gmp
+  term: Good manufacturing practice (GMP)
+  definition: The FDA's rules for how medicines must be made, tested and stored so every batch is safe and the same. Inspectors check factories against them, and a failed inspection can block an approval even when the trials succeeded. Often written CGMP, for "current."
+  learn: how-a-medicine-gets-made
