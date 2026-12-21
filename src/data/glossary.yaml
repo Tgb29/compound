@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: royalty
+  term: Royalty
+  definition: A cut of a drug's future sales paid to whoever invented or licensed it out, usually a percentage like 5% or 15%. In licensing deals it comes on top of the upfront and milestone payments, and it is only paid if the drug reaches the market and sells.
+  learn: read-biotech-like-an-investor
