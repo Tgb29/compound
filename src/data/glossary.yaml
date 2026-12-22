@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: boxed-warning
+  term: Boxed warning
+  definition: The FDA's strongest safety warning, printed in a black box at the top of a drug's label. It flags risks that can be serious or deadly. A drug can still be approved with one when its benefits are judged to outweigh those risks.
+  learn: how-a-medicine-gets-made
