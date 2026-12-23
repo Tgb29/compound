@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: priority-review
+  term: Priority review
+  definition: A faster FDA review for drugs that could be a major improvement in treating a serious condition. The agency aims to decide about six months after accepting the application, instead of about ten. It speeds up the decision; it doesn't lower the bar for approval.
+  learn: how-a-medicine-gets-made
