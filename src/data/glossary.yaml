@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: clinical-hold
+  term: Clinical hold
+  definition: An FDA order that stops a drug's human trials from starting or continuing until safety or other concerns are resolved. It isn't a final rejection; many holds are lifted once the company answers the agency's questions.
+  learn: how-a-medicine-gets-made
