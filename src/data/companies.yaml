@@ -68,9 +68,9 @@
   kind: public
   focus: ai-discovery
   what: Uses generative AI to choose disease targets and design molecules. Listed in Hong Kong since Dec 2025.
-  latest: "Sep 2026: first patient dosed in its Phase 3 trial of rentosertib for lung scarring."
+  latest: "Dec 2026: opened an automated lab in China for AI-designed cyclic peptides (ring-shaped drugs). It says it has named 13 preclinical candidates this year."
   url: https://insilico.com
-  source: https://insilico.com/news/isn1009261-insilico-medicine-doses-first-patient-genesis-ipf-3
+  source: https://www.prnewswire.com/news-releases/insilico-medicine-unveils-the-automated-ai-driven-infrastructure-for-cyclic-peptide-engineering-design-and-production-302973593.html
 
 - id: generate
   name: Generate Biomedicines
