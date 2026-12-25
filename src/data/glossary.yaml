@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: self-controlled-trial
+  term: Self-controlled trial
+  definition: A trial that compares each patient with their own past instead of with a separate placebo group. Useful for very rare diseases, but people may improve for other reasons, such as joining just after an unusually bad stretch.
+  learn: how-to-read-a-paper
