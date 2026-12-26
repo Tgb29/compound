@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: medicare-price-negotiation
+  term: Medicare price negotiation
+  definition: A program created by the 2022 Inflation Reduction Act that lets Medicare bargain with drugmakers over the prices of some of its costliest older medicines. The result is what Medicare plans pay, not what a patient pays at the pharmacy.
+  learn: read-biotech-like-an-investor
