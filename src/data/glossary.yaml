@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: clinical-remission
+  term: Clinical remission
+  definition: When a patient's symptoms are mostly or completely gone, measured by a set scoring system. It doesn't mean cured, since symptoms can come back. Each trial defines remission its own way, so rates from different trials can't be compared directly.
+  learn: how-to-read-a-paper
