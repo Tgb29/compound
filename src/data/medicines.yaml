@@ -19,11 +19,11 @@
   ticker: LLY
   area: obesity
   what: Daily pill. A small-molecule GLP-1 drug (not a protein), so it can be taken any time, with or without food.
-  stage: Approved (US)
-  latest: "Oct 2026: the EU medicines committee recommended approval for weight management and type 2 diabetes. The FDA approved it for obesity in Apr 2026."
-  next: The European Commission's final decision, usually a few weeks after the committee's opinion. A US decision for type 2 diabetes is pending, with no public date.
-  asof: 2026-10-16
-  source: https://www.pharmexec.com/view/ema-panel-backs-lilly-foundayo-obesity-type-2-diabetes-europe
+  stage: Approved (US, EU, Japan)
+  latest: "Dec 2026: Japan approved it for obesity, with limits based on weight and related illnesses. The FDA (type 2 diabetes) and the European Commission (weight management and type 2 diabetes) also approved it in December."
+  next: Country-by-country launches in the EU.
+  asof: 2026-12-24
+  source: https://europepharmatoday.com/news/lilly-foundayo-orforglipron-japan-approval-december-2026
 
 - id: wegovy-pill
   name: Wegovy pill (oral semaglutide 25 mg)
