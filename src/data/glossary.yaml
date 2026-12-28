@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: enforcement-discretion
+  term: Enforcement discretion
+  definition: When a regulator says it won't act against something the rules don't formally allow, usually under set conditions. It isn't an approval, the law hasn't changed, and the regulator can reverse course.
+  learn: how-a-medicine-gets-made
