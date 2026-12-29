@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: reverse-stock-split
+  term: Reverse stock split
+  definition: "When a company combines its shares into fewer, higher-priced ones: in a 1-for-40 split, 40 shares become one worth about 40 times as much. The company's total value doesn't change by itself. Small biotechs often do it because Nasdaq can remove stocks that stay below $1."
+  learn: read-biotech-like-an-investor
