@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: list-price
+  term: List price
+  definition: "A drug's official price before discounts. Insurers usually negotiate rebates and pay less, but some patients' costs are still based on the list price, for example until they've met their yearly deductible."
+  learn: read-biotech-like-an-investor
