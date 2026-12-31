@@ -211,3 +211,8 @@
   term: Post hoc analysis
   definition: Slicing a trial's data in ways that weren't planned before it started, such as looking only at women. Useful for ideas, but it can't prove anything on its own.
   learn: how-to-read-a-paper
+
+- id: novel-drug
+  term: Novel drug
+  definition: The FDA's label for a medicine whose active ingredient it has generally never approved before. New doses, new uses and generic copies of older drugs don't count, so the yearly tally is a rough measure of how many truly new medicines reach patients.
+  learn: how-a-medicine-gets-made
